@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>Postlar ro'yxati</p>
+
+<hr>
+{% for post in posts %}
+    <p>{{ post.title }}</p>
+    <p>{{ post.content }}</p>
+{% empty %}
+    <p>Hozircha post yo‘q</p>
+{% endfor %}
+<a href="{% url 'post_create' %}">Post qo'shish</a>
+<hr>
+</body>
+</html>
